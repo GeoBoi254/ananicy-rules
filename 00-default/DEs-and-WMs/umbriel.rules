@@ -1,2 +1,2 @@
 # https://github.com/noctalia-dev/umbriel
-{ "name": "noctalia", "type": "LowLatency_RT" }
+{ "name": "umbriel", "type": "LowLatency_RT" }
