@@ -6,6 +6,7 @@
 { "name": "xdg-desktop-portal-kde", "type": "Service" }
 { "name": "xdg-desktop-portal-lxqt", "type": "Service" }
 { "name": "xdg-desktop-portal-shana", "type": "Service" }
+{ "name": "xdg-desktop-portal-umbriel", "type": "Service" }
 { "name": "xdg-desktop-portal-wlr", "type": "Service" }
 { "name": "xdg-desktop-portal-xapp", "type": "Service" }
 
